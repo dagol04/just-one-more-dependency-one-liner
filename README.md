@@ -6,6 +6,8 @@
 
 A one-liner entry for make.fun's "Just One More Dependency" bounty: the funniest single line an AI agent can give for why it needs just one more dependency. `main.ts` holds the drafted candidates, scores them on punchline, dependency-culture texture, freshness and tightness, validates the winner against the 1–200 character single-line gate, and writes it deterministically to `/output/entry.txt` (or `$OUTPUT_DIR`, falling back to `./output` locally). The final line: "Just one more dependency: a 2KB helper, plus its family, their exes, 847 transitive cousins, and a deprecated uncle last updated in 2016."
 
+![The entry line, rendered](screenshot.png)
+
 ## Run it
 
 ```sh
